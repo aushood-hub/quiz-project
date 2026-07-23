@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style 1 — Playful & Colorful</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #FFF9C4 0%, #FCE4EC 50%, #E8F5E9 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', sans-serif;
+    padding: 24px;
+  }
+  .label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #E91E8C;
+    margin-bottom: 12px;
+  }
+  h1 {
+    font-size: 32px;
+    font-weight: 800;
+    color: #1A1A2E;
+    margin-bottom: 6px;
+    text-align: center;
+  }
+  .subtitle {
+    font-size: 15px;
+    color: #666;
+    margin-bottom: 36px;
+    text-align: center;
+  }
+  .card {
+    background: #fff;
+    border-radius: 24px;
+    padding: 36px;
+    max-width: 520px;
+    width: 100%;
+    box-shadow: 0 8px 40px rgba(233,30,140,0.12), 0 2px 8px rgba(0,0,0,0.06);
+  }
+  .progress {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 28px;
+  }
+  .progress-dot {
+    height: 8px;
+    border-radius: 4px;
+    flex: 1;
+    background: #F0F0F0;
+  }
+  .progress-dot.active { background: #E91E8C; }
+  .progress-dot.done { background: #FFB3D9; }
+  .question {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1A1A2E;
+    margin-bottom: 24px;
+    line-height: 1.4;
+  }
+  .emoji { font-size: 28px; margin-bottom: 8px; display: block; }
+  .options { display: flex; flex-direction: column; gap: 12px; }
+  .option {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 20px;
+    border-radius: 16px;
+    border: 2px solid #F0F0F0;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: #FAFAFA;
+  }
+  .option:hover { border-color: #E91E8C; background: #FFF0F7; transform: translateX(4px); }
+  .option.selected { border-color: #E91E8C; background: #FFF0F7; }
+  .option-icon {
+    width: 44px; height: 44px;
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px;
+    flex-shrink: 0;
+  }
+  .opt-a .option-icon { background: #FFF3E0; }
+  .opt-b .option-icon { background: #E8F5E9; }
+  .opt-c .option-icon { background: #EDE7F6; }
+  .opt-d .option-icon { background: #E3F2FD; }
+  .option-text { font-size: 15px; color: #333; font-weight: 500; }
+  .step { font-size: 13px; color: #999; margin-top: 4px; }
+</style>
+</head>
+<body>
+  <div class="label">☕ Style Preview 1</div>
+  <h1>What's Your Coffee Personality?</h1>
+  <p class="subtitle">Answer 6 quick questions to find your perfect brew</p>
+
+  <div class="card">
+    <div class="progress">
+      <div class="progress-dot done"></div>
+      <div class="progress-dot active"></div>
+      <div class="progress-dot"></div>
+      <div class="progress-dot"></div>
+      <div class="progress-dot"></div>
+      <div class="progress-dot"></div>
+    </div>
+
+    <span class="emoji">🌅</span>
+    <div class="question">It's Saturday morning. What does your ideal morning look like?</div>
+
+    <div class="options">
+      <div class="option opt-a">
+        <div class="option-icon">🏔️</div>
+        <div>
+          <div class="option-text">Up early for a hike or outdoor adventure</div>
+        </div>
+      </div>
+      <div class="option opt-b selected">
+        <div class="option-icon">☕</div>
+        <div>
+          <div class="option-text">Slow morning, good coffee, no rush</div>
+        </div>
+      </div>
+      <div class="option opt-c">
+        <div class="option-icon">🥑</div>
+        <div>
+          <div class="option-text">Morning run, smoothie, and a healthy breakfast</div>
+        </div>
+      </div>
+      <div class="option opt-d">
+        <div class="option-icon">🛋️</div>
+        <div>
+          <div class="option-text">Sleeping in — weekends are for rest</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="step" style="margin-top:20px; text-align:right;">Question 2 of 6</div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style 3 — Bold & Dramatic</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    min-height: 100vh;
+    background: #0A0A0A;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', sans-serif;
+    padding: 24px;
+  }
+  .label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: #C8A97E;
+    margin-bottom: 16px;
+  }
+  h1 {
+    font-size: 34px;
+    font-weight: 900;
+    color: #FFFFFF;
+    margin-bottom: 6px;
+    text-align: center;
+    letter-spacing: -1px;
+    text-transform: uppercase;
+  }
+  .subtitle {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 40px;
+    text-align: center;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  .card {
+    background: #141414;
+    border: 1px solid #222;
+    padding: 40px;
+    max-width: 520px;
+    width: 100%;
+    position: relative;
+  }
+  .card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 3px; height: 100%;
+    background: #C8A97E;
+  }
+  .progress {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 32px;
+  }
+  .progress-bar { height: 2px; flex: 1; background: #2A2A2A; }
+  .progress-bar.done { background: #C8A97E; }
+  .progress-bar.active { background: #C8A97E; }
+  .question-num {
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #C8A97E;
+    margin-bottom: 14px;
+  }
+  .question {
+    font-size: 21px;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin-bottom: 32px;
+    line-height: 1.4;
+    text-transform: uppercase;
+    letter-spacing: -0.3px;
+  }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .option {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 20px;
+    border: 1px solid #222;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: #0F0F0F;
+  }
+  .option:hover { border-color: #C8A97E; background: #1A1208; }
+  .option.selected { border-color: #C8A97E; background: #1A1208; }
+  .option-letter {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #C8A97E;
+    min-width: 20px;
+  }
+  .option-text { font-size: 14px; color: #AAA; font-weight: 500; letter-spacing: 0.3px; }
+  .option.selected .option-text { color: #FFF; }
+</style>
+</head>
+<body>
+  <div class="label">☕ Style Preview 3</div>
+  <h1>Coffee Personality</h1>
+  <p class="subtitle">Discover your cup</p>
+
+  <div class="card">
+    <div class="progress">
+      <div class="progress-bar done"></div>
+      <div class="progress-bar active"></div>
+      <div class="progress-bar"></div>
+      <div class="progress-bar"></div>
+      <div class="progress-bar"></div>
+      <div class="progress-bar"></div>
+    </div>
+
+    <div class="question-num">02 / 06</div>
+    <div class="question">Your ideal Saturday morning?</div>
+
+    <div class="options">
+      <div class="option">
+        <div class="option-letter">A</div>
+        <div class="option-text">Up early — hike, adventure, movement</div>
+      </div>
+      <div class="option selected">
+        <div class="option-letter">B</div>
+        <div class="option-text">Slow morning, great coffee, nowhere to be</div>
+      </div>
+      <div class="option">
+        <div class="option-letter">C</div>
+        <div class="option-text">Run, smoothie, clean start to the day</div>
+      </div>
+      <div class="option">
+        <div class="option-letter">D</div>
+        <div class="option-text">Sleep in — rest is productive</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
