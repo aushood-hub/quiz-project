@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# What's Your Coffee Personality?
 
-## Getting Started
+A six-question quiz that matches you to a coffee. I took it from written requirements to a live web app, building with Claude Code.
 
-First, run the development server:
+**Try it:** https://quiz-project-xi-mauve.vercel.app
+
+Built as a project in a Claude Code course for product managers.
+
+## The goal
+
+Give someone a quick, shareable answer to a light question, on one screen, with no sign-up.
+
+## Product decisions
+
+| Decision | Choice |
+|---|---|
+| Length | Six questions, four options each, one tap to advance |
+| Outcomes | Four personalities, each tied to one coffee and a tagline |
+| Result | All four ranked by answer count, so the result shows a mix and not only a label |
+| Visual style | Compared four mock-ups, then combined the layout of one (card, icons, progress bar) with the light palette of another |
+| Scope cuts | No images, accounts or database in the first version |
+
+The full spec, including every question and the scoring rule, is in [REQUIREMENTS.md](REQUIREMENTS.md). The mock-ups are the `style-preview-*.html` files.
+
+## What testing changed
+
+Testing the first live version turned up two problems with the result screen.
+
+| Problem | Fix |
+|---|---|
+| A 3-3 tie showed only one winner, whichever type came first in the list | Every top-scoring type now shows, as a blended result |
+| A 4-1-1 split showed 67%, 17% and 17%, which totals 101% | Results now show answer counts ("4 of 6"), which are exact and keep tied types equal |
+
+## What I would measure next
+
+Nothing is instrumented yet. I would track:
+
+- Completion rate, and the question where people drop off
+- Share of results by personality, to spot questions that lean toward one type
+- Retake rate
+
+## Stack
+
+Next.js, React, TypeScript and Tailwind CSS, deployed on Vercel.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

@@ -11,13 +11,17 @@
 
 ## Result Display
 
-**Style: Show all percentages**
+**Style: Show all four results**
 
-At the end of the quiz, display all 4 personalities ranked by how often the user selected each one, shown as percentages. Example:
-- 50% Bold Adventurer → Double Espresso
-- 30% Sweet Enthusiast → Caramel Latte
-- 20% Health Nut → Oat Milk Americano
-- 0% Artisan Snob → Pour-Over
+At the end of the quiz, display all 4 personalities ranked by how often the user selected each one, shown as answer counts. Example:
+- 3 of 6 Bold Adventurer → Double Espresso
+- 2 of 6 Sweet Enthusiast → Caramel Latte
+- 1 of 6 Health Nut → Oat Milk Americano
+- 0 of 6 Artisan Snob → Pour-Over
+
+If two or more personalities share the highest count, show a blended result that names each of them and their coffees.
+
+---
 
 ## Visual Style
 
@@ -83,6 +87,6 @@ Each answer is tagged with the personality it maps to (for scoring logic).
 ## Scoring Logic
 
 Each answer increments a counter for one of the 4 personalities. At the end:
-1. Calculate each personality's count as a percentage of total answers (6 questions)
-2. Display all 4 results ranked highest to lowest
-3. Each result shows: personality name, coffee recommendation, tagline, and percentage
+1. Rank all 4 personalities by count, highest first
+2. Treat every personality with the highest count as a winner
+3. Each result shows: personality name, coffee recommendation and count; winners also show their tagline

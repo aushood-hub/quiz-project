@@ -113,7 +113,7 @@ export default function QuizApp() {
     <main className="min-h-screen bg-gray-50 flex flex-col items-center justify-center px-4 py-12">
       <div className="mb-8 text-center">
         <p className="text-xs font-semibold tracking-widest uppercase text-stone-400 mb-2">☕ Personality Quiz</p>
-        <h1 className="text-3xl font-bold text-stone-800 tracking-tight">What's Your Coffee Personality?</h1>
+        <h1 className="text-3xl font-bold text-stone-800 tracking-tight">What&apos;s Your Coffee Personality?</h1>
         <p className="text-stone-400 mt-2 text-sm">Answer 6 questions to find your perfect brew</p>
       </div>
 
